@@ -1,6 +1,16 @@
 # Welcome to the lunchbox wiki!
 
 A workshop about Ansible. 
+## Topics in this workshop
+* How to organize your content.
+* Format with style.
+* Inventories and * environments.
+* Variable precendence.
+* A vault with secrets.
+* Build quality in.
+* Roles in detail.
+* Managing efforts.
+* Benchmarking where you are.
 
 ## What is Ansible? 
 A radically simple IT automation engine for:
@@ -17,14 +27,3 @@ A radically simple IT automation engine for:
 * Secure, only SSH.
 * Integrates really well with cloud, Docker, etc.
 * Role-based access & delegation in Tower.
-
-## Topics in this workshop
-* How to organize your content.
-* Format with style.
-* Inventories and * environments.
-* Variable precendence.
-* A vault with secrets.
-* Build quality in.
-* Roles in detail.
-* Managing efforts.
-* Benchmarking where you are.
